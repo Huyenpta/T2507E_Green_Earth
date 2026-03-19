@@ -11,3 +11,35 @@ code {
   font-family: source-code-pro, Menlo, Monaco, Consolas, 'Courier New',
     monospace;
 }
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+}
+
+.hero-section {
+  min-height: 90vh;
+  background: linear-gradient(rgba(0, 80, 40, 0.6), rgba(0, 80, 40, 0.6)),
+              url("/images/anh-phong-canh-dep-24.jpg");
+  background-position: center;
+  background-size: cover;
+  background-repeat: no-repeat;
+}
+
+.card {
+  border-radius: 16px;
+  transition: transform 0.3s ease;
+}
+
+.card:hover {
+  transform: translateY(-5px);
+}
+
+img {
+  object-fit: cover;
+}
+.App_container {
+  background-color: #f0f8ff;
+  background-image: url(/images/anh-phong-canh-dep-24.jpg) ;
+  background-size: cover;
+  background-position: center;
+}
